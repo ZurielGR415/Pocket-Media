@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MediaPocket</string>
+    <string name="share_target_label">Guardar con MediaPocket</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Responsible use dialog -->
+    <string name="legal_dialog_title">Aviso de uso responsable</string>
+    <string name="legal_dialog_intro">MediaPocket es una herramienta de archivo local sin servidores intermedios.</string>
+    <string name="legal_dialog_point_1">• Descarga únicamente contenido propio, con licencia abierta o para el que tengas permiso.</string>
+    <string name="legal_dialog_point_2">• El contenido con DRM, privado o que requiere sesión se rechaza automáticamente. No se usan cookies ni métodos de elusión.</string>
+    <string name="legal_dialog_point_3">• Las marcas de agua y la atribución al autor se conservan en tu historial local.</string>
+    <string name="legal_dialog_point_4">• MediaPocket es un proyecto independiente sin afiliación con plataformas de terceros.</string>
+    <string name="legal_dialog_accept">Entiendo y acepto</string>
+    <string name="legal_dialog_close">Cerrar</string>
+
+    <!-- Engine initialization -->
+    <string name="engine_initializing">Preparando el motor multimedia local…</string>
+    <string name="engine_init_failed">No se pudo iniciar el motor local: %1$s</string>
+    <string name="engine_retry">Reintentar</string>
+
+    <!-- Home screen -->
+    <string name="home_header_subtitle">Archivo local para enlaces públicos HTTPS</string>
+    <string name="url_input_label">URL del recurso (HTTPS)</string>
+    <string name="url_input_placeholder">Pega un enlace público https://</string>
+    <string name="action_paste">Pegar</string>
+    <string name="action_clear">Limpiar</string>
+    <string name="action_analyze">Analizar</string>
+    <string name="analyzing_link">Obteniendo detalles del recurso…</string>
+    <string name="clipboard_empty">El portapapeles está vacío</string>
+    <string name="preview_untitled">Recurso sin título</string>
+    <string name="preview_unknown_author">Autor desconocido</string>
+    <string name="preview_open_source">Ver fuente original</string>
+    <string name="format_section_title">Elige formato y calidad</string>
+    <string name="format_best_mp4">Mejor MP4</string>
+    <string name="format_audio_m4a">Audio (M4A)</string>
+    <string name="format_audio_mp3">Audio (MP3)</string>
+    <string name="format_video_resolution">%1$dp MP4</string>
+    <string name="format_size_approx">~%1$s</string>
+    <string name="action_download">Descargar</string>
+    <string name="download_enqueued">Descarga iniciada en segundo plano</string>
+    <string name="active_downloads_banner">%1$d descarga(s) activa(s) — Ver historial</string>
+    <string name="home_tip_title">Consejo: Usa Compartir desde otra app</string>
+    <string name="home_tip_body">Elige “Guardar con MediaPocket” en el menú Compartir de Android para abrir la vista previa aquí y seleccionar la calidad.</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_url">Ingresa una URL pública https:// válida. No se admiten direcciones locales ni privadas.</string>
+    <string name="error_drm_protected">Este contenido está protegido con DRM y no se puede descargar.</string>
+    <string name="error_private_restricted">Este contenido es privado, requiere inicio de sesión o está restringido. MediaPocket solo admite recursos públicos.</string>
+    <string name="error_unsupported">Este enlace no es compatible o no se encontraron formatos descargables.</string>
+    <string name="error_network">Error de red al consultar la fuente. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="error_engine_not_ready">El motor local aún está iniciando. Intenta de nuevo en unos segundos.</string>
+    <string name="error_generic">No se pudo procesar este enlace: %1$s</string>
+    <string name="error_download_failed">La descarga falló</string>
+
+    <!-- History screen -->
+    <string name="history_empty_title">Sin descargas todavía</string>
+    <string name="history_empty_body">Analiza un enlace público en Inicio o compártelo directamente con MediaPocket.</string>
+    <string name="status_queued">En cola</string>
+    <string name="status_downloading">Descargando (%1$d%%)</string>
+    <string name="status_saving">Guardando en la galería…</string>
+    <string name="status_completed">Guardado</string>
+    <string name="status_failed">Error</string>
+    <string name="status_cancelled">Cancelado</string>
+    <string name="action_open">Abrir</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_source">Fuente</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="delete_dialog_title">Eliminar registro</string>
+    <string name="delete_dialog_body">¿Deseas eliminar “%1$s” solo del historial o también borrar el archivo guardado?</string>
+    <string name="delete_history_only">Solo historial</string>
+    <string name="delete_with_file">Historial y archivo</string>
+    <string name="no_app_to_open">No se encontró una aplicación compatible para abrir este elemento.</string>
+    <string name="saved_location_video">Movies/MediaPocket</string>
+    <string name="saved_location_audio">Music/MediaPocket</string>
+    <string name="eta_seconds">Faltan %1$d s</string>
+    <string name="eta_minutes">Faltan %1$d min %2$d s</string>
+
+    <!-- Settings screen -->
+    <string name="settings_engine_section">Motor multimedia local</string>
+    <string name="settings_engine_version_label">Versión del extractor</string>
+    <string name="settings_engine_version_unknown">Aún no inicializado</string>
+    <string name="settings_update_button">Actualizar extractor</string>
+    <string name="settings_updating">Buscando actualizaciones…</string>
+    <string name="settings_update_done">Extractor actualizado correctamente.</string>
+    <string name="settings_update_up_to_date">El extractor ya está al día.</string>
+    <string name="settings_update_failed">Error al actualizar: %1$s</string>
+    <string name="settings_legal_section">Legal y privacidad</string>
+    <string name="settings_responsible_use_title">Uso responsable y aviso legal</string>
+    <string name="settings_responsible_use_desc">Consulta la política no-DRM, atribución y uso local.</string>
+    <string name="settings_license_title">Licencia de código abierto (GPL-3.0)</string>
+    <string name="settings_license_desc">MediaPocket %1$s — Software libre y de código abierto.</string>
+    <string name="settings_storage_section">Almacenamiento e historial</string>
+    <string name="settings_storage_info">Los videos se guardan en Movies/MediaPocket y el audio en Music/MediaPocket.</string>
+    <string name="settings_clear_history">Limpiar historial de descargas</string>
+    <string name="settings_clear_history_desc">Elimina solo los registros; los archivos guardados en la galería se conservan.</string>
+    <string name="clear_history_confirm_title">¿Limpiar historial?</string>
+    <string name="clear_history_confirm_body">Se borrarán todos los registros de la pestaña Historial. Tus archivos en Movies y Music no se eliminarán.</string>
+    <string name="history_cleared">Historial limpiado</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Descargas</string>
+    <string name="notif_channel_desc">Muestra el progreso de las descargas activas de MediaPocket</string>
+    <string name="notif_downloading_title">Descargando archivo…</string>
+    <string name="notif_saving_text">Guardando archivo en la galería…</string>
+    <string name="notif_completed_title">Descarga guardada</string>
+    <string name="notif_failed_title">Descarga fallida</string>
+</resources>

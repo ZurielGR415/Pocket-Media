@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MediaPocket</string>
+    <string name="share_target_label">Save with MediaPocket</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Responsible use dialog -->
+    <string name="legal_dialog_title">Responsible Use Notice</string>
+    <string name="legal_dialog_intro">MediaPocket is an offline, on-device media archive tool with no backend servers.</string>
+    <string name="legal_dialog_point_1">• Only download media you own, have permission to save, or that is under an open license.</string>
+    <string name="legal_dialog_point_2">• DRM-protected, private, or login-restricted media is automatically refused. No cookies or bypass methods are used.</string>
+    <string name="legal_dialog_point_3">• Original watermarks and creator attribution are preserved in your local history.</string>
+    <string name="legal_dialog_point_4">• MediaPocket is independent and not affiliated with any third-party platform.</string>
+    <string name="legal_dialog_accept">I understand and agree</string>
+    <string name="legal_dialog_close">Close</string>
+
+    <!-- Engine initialization -->
+    <string name="engine_initializing">Preparing local media engine…</string>
+    <string name="engine_init_failed">Local engine could not be initialized: %1$s</string>
+    <string name="engine_retry">Retry</string>
+
+    <!-- Home screen -->
+    <string name="home_header_subtitle">Local archival for public HTTPS links</string>
+    <string name="url_input_label">Media URL (HTTPS)</string>
+    <string name="url_input_placeholder">Paste a public https:// link</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_analyze">Analyze</string>
+    <string name="analyzing_link">Fetching media details…</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="preview_untitled">Untitled media</string>
+    <string name="preview_unknown_author">Unknown creator</string>
+    <string name="preview_open_source">View original source</string>
+    <string name="format_section_title">Choose format and quality</string>
+    <string name="format_best_mp4">Best MP4</string>
+    <string name="format_audio_m4a">Audio (M4A)</string>
+    <string name="format_audio_mp3">Audio (MP3)</string>
+    <string name="format_video_resolution">%1$dp MP4</string>
+    <string name="format_size_approx">~%1$s</string>
+    <string name="action_download">Download</string>
+    <string name="download_enqueued">Download started in background</string>
+    <string name="active_downloads_banner">%1$d active download(s) — View History</string>
+    <string name="home_tip_title">Tip: Use Share from any app</string>
+    <string name="home_tip_body">Choose “Save with MediaPocket” from Android’s Share menu to open the preview right here and pick your preferred quality.</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_url">Enter a valid public https:// URL. Local and private addresses are not supported.</string>
+    <string name="error_drm_protected">This media is protected by DRM and cannot be downloaded.</string>
+    <string name="error_private_restricted">This media is private, requires sign-in, or is restricted. MediaPocket only supports publicly accessible content.</string>
+    <string name="error_unsupported">This link is not supported or no downloadable formats were found.</string>
+    <string name="error_network">Network error while contacting the source. Check your connection and try again.</string>
+    <string name="error_engine_not_ready">The local engine is still starting up. Please try again in a moment.</string>
+    <string name="error_generic">Could not process this link: %1$s</string>
+    <string name="error_download_failed">Download failed</string>
+
+    <!-- History screen -->
+    <string name="history_empty_title">No downloads yet</string>
+    <string name="history_empty_body">Analyze a public link on the Home tab or share one directly to MediaPocket.</string>
+    <string name="status_queued">Queued</string>
+    <string name="status_downloading">Downloading (%1$d%%)</string>
+    <string name="status_saving">Saving to gallery…</string>
+    <string name="status_completed">Saved</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_source">Source</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="delete_dialog_title">Remove item</string>
+    <string name="delete_dialog_body">Do you want to remove “%1$s” from history only, or also delete the saved file?</string>
+    <string name="delete_history_only">History only</string>
+    <string name="delete_with_file">History &amp; file</string>
+    <string name="no_app_to_open">No compatible app found to open this item.</string>
+    <string name="saved_location_video">Movies/MediaPocket</string>
+    <string name="saved_location_audio">Music/MediaPocket</string>
+    <string name="eta_seconds">%1$ds left</string>
+    <string name="eta_minutes">%1$dm %2$ds left</string>
+
+    <!-- Settings screen -->
+    <string name="settings_engine_section">Local media engine</string>
+    <string name="settings_engine_version_label">Extractor version</string>
+    <string name="settings_engine_version_unknown">Not initialized yet</string>
+    <string name="settings_update_button">Update extractor</string>
+    <string name="settings_updating">Checking for updates…</string>
+    <string name="settings_update_done">Extractor updated successfully.</string>
+    <string name="settings_update_up_to_date">Extractor is already up to date.</string>
+    <string name="settings_update_failed">Update failed: %1$s</string>
+    <string name="settings_legal_section">Legal &amp; privacy</string>
+    <string name="settings_responsible_use_title">Responsible Use &amp; Legal Notice</string>
+    <string name="settings_responsible_use_desc">Review non-DRM, attribution, and local-only policy.</string>
+    <string name="settings_license_title">Open-Source License (GPL-3.0)</string>
+    <string name="settings_license_desc">MediaPocket %1$s — Free and open-source software.</string>
+    <string name="settings_storage_section">Storage &amp; history</string>
+    <string name="settings_storage_info">Videos save to Movies/MediaPocket and audio saves to Music/MediaPocket.</string>
+    <string name="settings_clear_history">Clear download history</string>
+    <string name="settings_clear_history_desc">Removes records only; saved gallery files remain intact.</string>
+    <string name="clear_history_confirm_title">Clear history?</string>
+    <string name="clear_history_confirm_body">All entries in the History tab will be removed. Your saved files in Movies and Music will not be deleted.</string>
+    <string name="history_cleared">History cleared</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Downloads</string>
+    <string name="notif_channel_desc">Shows progress for active MediaPocket downloads</string>
+    <string name="notif_downloading_title">Downloading media…</string>
+    <string name="notif_saving_text">Saving file to gallery…</string>
+    <string name="notif_completed_title">Download saved</string>
+    <string name="notif_failed_title">Download failed</string>
+</resources>
