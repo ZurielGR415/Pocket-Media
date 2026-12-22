@@ -2,6 +2,14 @@
 
 Utilidad gratuita y de código abierto para Android (10+) diseñada para **archivar y gestionar enlaces multimedia públicos en el propio dispositivo**, sin servidores intermedios ni rastreo.
 
+## Descarga directa (Android 10+)
+
+[![Descargar APK](https://img.shields.io/badge/Descargar_APK-MediaPocket--latest.apk-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ZurielGR415/Pocket-Media/releases/download/latest/MediaPocket-latest.apk)
+
+- **1 clic, sin iniciar sesión y sin `.zip`:** descarga directa de [`MediaPocket-latest.apk`](https://github.com/ZurielGR415/Pocket-Media/releases/download/latest/MediaPocket-latest.apk) (actualizado automáticamente en cada `push` a `main`).
+- **Instalación:** al abrir el APK en tu teléfono, si Android lo solicita, activa *«Instalar apps desconocidas»* para tu navegador o gestor de archivos.
+- **Todas las versiones:** consulta [Releases](https://github.com/ZurielGR415/Pocket-Media/releases).
+
 > **Aviso legal importante:** MediaPocket es una herramienta de uso personal y local. Úsala únicamente con contenido propio, de dominio público, bajo licencias abiertas o para el que cuentes con autorización expresa de su titular. Revisa [DISCLAIMER.md](DISCLAIMER.md) antes de usar o redistribuir la aplicación.
 
 ## Características principales
