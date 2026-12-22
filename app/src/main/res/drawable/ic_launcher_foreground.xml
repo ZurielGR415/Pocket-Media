@@ -4,34 +4,20 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Back envelope (offset up-right for minimalist stacked feel) -->
+    <!-- Back folder silhouette with rounded top-left tab (minimalist layered style) -->
     <path
         android:fillColor="#FFFFFF"
-        android:fillAlpha="0.42"
-        android:pathData="M41,32 L71,32 C73.76,32 76,34.24 76,37 L76,55 C76,57.76 73.76,60 71,60 L41,60 C38.24,60 36,57.76 36,55 L36,37 C36,34.24 38.24,32 41,32 Z" />
-    <!-- Front envelope -->
+        android:fillAlpha="0.48"
+        android:pathData="M36,33 L46,33 C48.2,33 49.4,34 50.8,36 L52.6,38.4 C53.4,39.4 54.4,39.8 55.8,39.8 L72,39.8 C75.3,39.8 78,42.5 78,45.8 L78,67 C78,70.3 75.3,73 72,73 L36,73 C32.7,73 30,70.3 30,67 L30,39 C30,35.7 32.7,33 36,33 Z" />
+    <!-- Front folder face -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M33,41 L65,41 C67.76,41 70,43.24 70,46 L70,64 C70,66.76 67.76,69 65,69 L33,69 C30.24,69 28,66.76 28,64 L28,46 C28,43.24 30.24,41 33,41 Z" />
-    <!-- Minimalist envelope V-flap -->
+        android:pathData="M36,44 L72,44 C75.3,44 78,46.7 78,50 L78,67 C78,70.3 75.3,73 72,73 L36,73 C32.7,73 30,70.3 30,67 L30,50 C30,46.7 32.7,44 36,44 Z" />
+    <!-- Clean downward arrow pointing into the folder -->
     <path
-        android:pathData="M31,45 L49,57.5 L67,45"
+        android:pathData="M54,49.5 L54,64.5 M46.5,58 L54,65.5 L61.5,58"
         android:strokeColor="#0F766E"
-        android:strokeWidth="3.4"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round" />
-    <!-- Subtle dark-teal ring + badge for the save arrow -->
-    <path
-        android:fillColor="#0F766E"
-        android:pathData="M69,55 A12,12 0 1,1 68.99,55 Z" />
-    <path
-        android:fillColor="#134E4A"
-        android:pathData="M69,57.5 A9.5,9.5 0 1,1 68.99,57.5 Z" />
-    <!-- Minimalist downward save arrow -->
-    <path
-        android:pathData="M69,62.5 L69,71 M64.8,67.2 L69,71.4 L73.2,67.2"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="2.8"
+        android:strokeWidth="4.4"
         android:strokeLineCap="round"
         android:strokeLineJoin="round" />
 </vector>
