@@ -15,6 +15,10 @@ val hasReleaseSigning =
         releaseStorePassword != null &&
         releaseKeyAlias != null &&
         releaseKeyPassword != null
+val buildCommitSha: String = (System.getenv("GITHUB_SHA") ?: "local")
+    .trim()
+    .take(7)
+    .ifEmpty { "local" }
 
 android {
     namespace = "com.mediapocket.app"
@@ -26,6 +30,8 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
+
+        buildConfigField("String", "BUILD_COMMIT_SHA", "\"$buildCommitSha\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 

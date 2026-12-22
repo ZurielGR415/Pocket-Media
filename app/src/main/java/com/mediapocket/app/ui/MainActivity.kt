@@ -156,6 +156,7 @@ private fun MediaPocketRoot(
     val hasAcceptedTerms by viewModel.hasAcceptedTerms.collectAsStateWithLifecycle()
     val engineVersion by viewModel.engineVersion.collectAsStateWithLifecycle()
     val updateState by viewModel.updateState.collectAsStateWithLifecycle()
+    val appUpdateState by viewModel.appUpdateState.collectAsStateWithLifecycle()
     val shareNavigateEvent by viewModel.shareNavigateEvent.collectAsStateWithLifecycle()
 
     var currentTab by remember { mutableStateOf(AppTab.HOME) }
@@ -313,6 +314,9 @@ private fun MediaPocketRoot(
             AppTab.SETTINGS -> SettingsScreen(
                 engineVersion = engineVersion,
                 updateState = updateState,
+                appUpdateState = appUpdateState,
+                onCheckAppUpdate = viewModel::checkForAppUpdate,
+                onDownloadAppUpdate = viewModel::downloadAndInstallAppUpdate,
                 onUpdateExtractor = viewModel::updateExtractor,
                 onOpenLegalNotice = { showLegalDialogFromSettings = true },
                 onClearHistory = {

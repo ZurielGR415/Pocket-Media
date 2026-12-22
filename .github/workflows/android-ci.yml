@@ -62,7 +62,10 @@ jobs:
         with:
           tag_name: latest
           name: MediaPocket (Última compilación)
-          body: Descarga directa de la última compilación automática desde `main` (APK debug para Android 10+).
+          body: |
+            Descarga directa de la última compilación automática desde `main` (APK debug para Android 10+).
+
+            build-sha:${{ github.sha }}
           prerelease: true
           make_latest: "false"
           files: dist/MediaPocket-latest.apk

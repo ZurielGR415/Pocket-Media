@@ -82,6 +82,17 @@
     <string name="eta_minutes">Faltan %1$d min %2$d s</string>
 
     <!-- Settings screen -->
+    <string name="settings_app_update_section">Actualizaciones de la app</string>
+    <string name="settings_app_version_label">Versión instalada</string>
+    <string name="settings_check_update_button">Buscar actualización</string>
+    <string name="settings_checking_update">Consultando GitHub Releases…</string>
+    <string name="settings_update_available">Actualización disponible: %1$s</string>
+    <string name="settings_download_install_button">Descargar e instalar</string>
+    <string name="settings_downloading_update">Descargando actualización (%1$d%%)</string>
+    <string name="settings_app_up_to_date">MediaPocket ya está actualizado.</string>
+    <string name="settings_app_update_error">Error al actualizar la app: %1$s</string>
+    <string name="settings_install_permission_needed">Activa «Instalar apps desconocidas» para MediaPocket y pulsa de nuevo Descargar e instalar.</string>
+    <string name="settings_install_ready">Instalador abierto. Confirma para actualizar.</string>
     <string name="settings_engine_section">Motor multimedia local</string>
     <string name="settings_engine_version_label">Versión del extractor</string>
     <string name="settings_engine_version_unknown">Aún no inicializado</string>

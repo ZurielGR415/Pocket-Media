@@ -82,6 +82,17 @@
     <string name="eta_minutes">%1$dm %2$ds left</string>
 
     <!-- Settings screen -->
+    <string name="settings_app_update_section">App updates</string>
+    <string name="settings_app_version_label">Installed version</string>
+    <string name="settings_check_update_button">Check for app update</string>
+    <string name="settings_checking_update">Checking GitHub Releases…</string>
+    <string name="settings_update_available">Update available: %1$s</string>
+    <string name="settings_download_install_button">Download &amp; install</string>
+    <string name="settings_downloading_update">Downloading update (%1$d%%)</string>
+    <string name="settings_app_up_to_date">MediaPocket is already up to date.</string>
+    <string name="settings_app_update_error">App update failed: %1$s</string>
+    <string name="settings_install_permission_needed">Allow “Install unknown apps” for MediaPocket, then tap Download &amp; install again.</string>
+    <string name="settings_install_ready">Installer opened. Confirm to update.</string>
     <string name="settings_engine_section">Local media engine</string>
     <string name="settings_engine_version_label">Extractor version</string>
     <string name="settings_engine_version_unknown">Not initialized yet</string>

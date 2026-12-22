@@ -12,6 +12,10 @@ import com.mediapocket.app.MediaPocketApp
 import com.mediapocket.app.data.engine.EngineInitState
 import com.mediapocket.app.data.engine.EngineUpdateOutcome
 import com.mediapocket.app.data.local.DownloadEntity
+import com.mediapocket.app.data.update.AppUpdateCheckResult
+import com.mediapocket.app.data.update.AppUpdateInfo
+import com.mediapocket.app.data.update.AppUpdater
+import com.mediapocket.app.data.update.InstallLaunchOutcome
 import com.mediapocket.app.domain.model.DrmProtectedException
 import com.mediapocket.app.domain.model.EngineError
 import com.mediapocket.app.domain.model.MediaFormatOption
@@ -50,6 +54,17 @@ sealed interface ExtractorUpdateState {
     data class Failed(val message: String) : ExtractorUpdateState
 }
 
+sealed interface AppUpdateState {
+    data object Idle : AppUpdateState
+    data object Checking : AppUpdateState
+    data class Available(val info: AppUpdateInfo) : AppUpdateState
+    data class Downloading(val info: AppUpdateInfo, val progressPercent: Int) : AppUpdateState
+    data object UpToDate : AppUpdateState
+    data object PermissionNeeded : AppUpdateState
+    data object InstallerLaunched : AppUpdateState
+    data class Failed(val message: String) : AppUpdateState
+}
+
 class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     private val app = application as MediaPocketApp
@@ -70,6 +85,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     private val _updateState = MutableStateFlow<ExtractorUpdateState>(ExtractorUpdateState.Idle)
     val updateState: StateFlow<ExtractorUpdateState> = _updateState.asStateFlow()
+
+    private val _appUpdateState = MutableStateFlow<AppUpdateState>(AppUpdateState.Idle)
+    val appUpdateState: StateFlow<AppUpdateState> = _appUpdateState.asStateFlow()
 
     private val _shareNavigateEvent = MutableStateFlow(0)
     val shareNavigateEvent: StateFlow<Int> = _shareNavigateEvent.asStateFlow()
@@ -307,6 +325,50 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             }.onFailure { throwable ->
                 _updateState.value = ExtractorUpdateState.Failed(
                     throwable.message ?: "Unknown update error",
+                )
+            }
+        }
+    }
+
+    fun checkForAppUpdate() {
+        val current = _appUpdateState.value
+        if (current is AppUpdateState.Checking || current is AppUpdateState.Downloading) return
+
+        _appUpdateState.value = AppUpdateState.Checking
+        viewModelScope.launch {
+            runCatching {
+                AppUpdater.checkForUpdate()
+            }.onSuccess { result ->
+                _appUpdateState.value = when (result) {
+                    is AppUpdateCheckResult.Available -> AppUpdateState.Available(result.info)
+                    AppUpdateCheckResult.UpToDate -> AppUpdateState.UpToDate
+                }
+            }.onFailure { throwable ->
+                _appUpdateState.value = AppUpdateState.Failed(
+                    throwable.message ?: "Network error",
+                )
+            }
+        }
+    }
+
+    fun downloadAndInstallAppUpdate(info: AppUpdateInfo) {
+        if (_appUpdateState.value is AppUpdateState.Downloading) return
+
+        _appUpdateState.value = AppUpdateState.Downloading(info, 0)
+        viewModelScope.launch {
+            runCatching {
+                val apkFile = AppUpdater.downloadApk(app, info) { percent ->
+                    _appUpdateState.value = AppUpdateState.Downloading(info, percent)
+                }
+                AppUpdater.launchInstaller(app, apkFile)
+            }.onSuccess { outcome ->
+                _appUpdateState.value = when (outcome) {
+                    InstallLaunchOutcome.LAUNCHED_INSTALLER -> AppUpdateState.InstallerLaunched
+                    InstallLaunchOutcome.OPENED_PERMISSION_SETTINGS -> AppUpdateState.PermissionNeeded
+                }
+            }.onFailure { throwable ->
+                _appUpdateState.value = AppUpdateState.Failed(
+                    throwable.message ?: "Download error",
                 )
             }
         }
